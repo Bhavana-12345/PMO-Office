@@ -1,0 +1,10 @@
+Project Name: DevOps Implementation
+
+Phase 1:
+Git Repository Setup
+
+Phase 2:
+Application Development
+
+Phase 3:
+Testing and Deployment
